@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffe shop Chatbot</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: system-ui, sans-serif;
+            background: #f5f7fa;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        h1 { font-size: 2rem; margin-bottom: .5rem; }
+        p { color: #666; }
+
+        /* Chatbot container */
+        #chatbot-wrapper {
+            width: 400px;
+            height: 600px;
+            box-shadow: 0 8px 25px rgba(0,0,0,.15);
+            border-radius: 12px;
+            overflow: hidden;
+            background: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Got a question?</h1>
+        <p>Chat with our assistant below.</p>
+    </header>
+
+    <!-- Zapier chatbot -->
+    <div id="chatbot-wrapper">
+        <script async type="module" 
+            src="https://interfaces.zapier.com/assets/web-components/zapier-interfaces/zapier-interfaces.esm.js"></script>
+        <zapier-interfaces-chatbot-embed
+            is-popup="false"
+            chatbot-id="cmfz778uq000apz6efugiq7ab"
+            height="600px"
+            width="400px">
+        </zapier-interfaces-chatbot-embed>
+    </div>
+
+</body>
+</html>
